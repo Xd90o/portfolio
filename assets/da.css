@@ -1,0 +1,158 @@
+/* ==========================================================================
+   DA DU BOOK DE ROMAIN — source unique des valeurs visuelles
+   --------------------------------------------------------------------------
+   Valeurs extraites des pages de référence : l'accueil (index.html) et Solo
+   (solo.html), complétées par les règles de la page « Ma DA » (da.html).
+   La doc complète est dans docs/design.md.
+
+   ÉTAT (déc. 2026) : ce fichier n'est PAS encore chargé par les pages
+   existantes. Toute NOUVELLE page doit le charger :
+     <link rel="stylesheet" href="/assets/da.css">
+   et n'utiliser que ces variables (jamais une valeur tapée à la main).
+   Les pages existantes y seront migrées une par une (voir docs/ROADMAP.md).
+
+   Règle : on n'ajoute rien ici sans l'accord de Romain. Les écarts relevés
+   sur les autres pages (docs/problemes.md) ne doivent PAS entrer ici.
+   ========================================================================== */
+
+:root {
+  /* ---- Palette de base (les 5 couleurs de « Ma DA ») ---- */
+  --encre: #121214;        /* fond de base, texte sur clair */
+  --creme: #F2EEE6;        /* papier, bulles, boutons clairs, texte sur sombre */
+  --orange: #FF5A1F;       /* la signature : ce qui compte */
+  --bleu: #5B8CFF;         /* le second accent */
+  --postit: #FFE98A;       /* les notes scotchées */
+  --blanc: #FFFFFF;        /* survol des liens, titres très clairs */
+
+  /* ---- Texte posé SUR une couleur d'accent (accueil) ---- */
+  --sur-orange: #1A0800;
+  --sur-bleu: #0B1030;
+
+  /* ---- Neutres de l'accueil ---- */
+  --gris-kicker: #A9A49B;  /* « // … », texte secondaire sur fond sombre */
+  --gris-texte: #D8D3C9;   /* paragraphes sur fond sombre */
+  --gris-clair: #5E5A53;   /* texte secondaire sur fond clair (crème) */
+  --gris-mention: #8E8A82; /* mentions, © , petites notes */
+  --gris-eteint: #6E6A63;  /* chiffre d'une case éteinte */
+  --rail: #2A2A2E;         /* fond de case / barre éteinte */
+  --carte-sombre: #1C1C20; /* carte sombre (Book pro) */
+  --fantome: #1F1F24;      /* grand « ROMAIN » de fond du pied de page */
+
+  /* ---- Couleurs fonctionnelles de l'accueil ----
+     (deux rouges coexistent : à trancher, voir docs/problemes.md) */
+  --rouge-erreur: #E8302A; /* champ invalide, survol « FUIR » */
+  --rouge-point: #E63946;  /* point clignotant « EN CE MOMENT », marge cahier */
+  --vert-dispo: #B6F23C;   /* point « DISPO POUR DES PROJETS » */
+  --jaune-chantier: #FFC21A; /* panneau « EN CONSTRUCTION » */
+  --surligneur: #FFE45C;   /* surlignage au survol (bande Book scolaire) */
+  --scotch: rgba(255, 246, 200, .85);
+
+  /* ---- Couleurs signature des univers (celles des cartes de l'accueil) ---- */
+  --u-solo: #39FF14;          --u-solo-texte: #062200;   /* Green Boy */
+  --u-solo-fond: #050505;
+  --u-darktrip: #0D0828;      --u-darktrip-accent: #B79BFF; --u-darktrip-pale: #DCDFFF;
+  --u-fcs: #3A1408;           --u-fcs-label: #FFC21A;    --u-fcs-label-texte: #2A1A00;
+  --u-youtube: #D7263D;
+  --u-rfx: #0B1A3A;
+  --u-chibi: #FF8FCB;         --u-chibi-texte: #2A0A22;
+  --u-panicore: #2A2019;      --u-panicore-texte: #E0C2A0;
+  --u-scolaire-bleu: #3A63D8;
+  --u-da-papier: #EFE6D4;
+
+  /* ---- Typographies ---- */
+  --f-titre: 'Anton', sans-serif;          /* titres, TOUJOURS en capitales, poids 400 */
+  --f-texte: 'Space Mono', monospace;      /* texte et labels (400 / 700) */
+  --f-note: 'Gochi Hand', cursive;         /* notes au feutre, bulles du chibi */
+  --f-darktrip: 'Pirata One', cursive;     /* réservée à Solo (ère Dark Trip) */
+  --f-risk: 'IM Fell English SC', serif;   /* réservée à Solo (chapitre Risk) */
+
+  /* ---- Mise en page ---- */
+  --page: 1440px;          /* largeur fixe de toutes les pages */
+  --marge: 48px;           /* marge gauche/droite des sections */
+
+  /* ---- Coins coupés & formes (clip-path) ---- */
+  --cut-etiquette: polygon(0 0, 100% 0, 94% 100%, 0 100%);          /* étiquette « DOSSIER 0X • … » */
+  --cut-bouton: polygon(6% 0, 100% 0, 94% 100%, 0 100%);            /* boutons de nav / retour */
+  --cut-label-tp: polygon(4% 0, 100% 0, 96% 100%, 0 100%);          /* étiquette de téléportation */
+  --cut-photo: polygon(0 0, calc(100% - 40px) 0, 100% 40px, 100% 100%, 40px 100%, 0 calc(100% - 40px));
+
+  /* ---- Ombres : dures, décalées, jamais floues ---- */
+  --ombre-modale: 10px 10px 0;     /* + couleur : var(--orange) ou var(--u-chibi) */
+  --ombre-feuille: 6px 6px 0;
+  --ombre-postit: 5px 6px 0 rgba(18, 18, 20, .15);
+  --ombre-papier: drop-shadow(4px 5px 0 rgba(18, 18, 20, .2));
+  --ombre-entete: 0 6px 0 rgba(0, 0, 0, .25);
+
+  /* ---- Mouvements ---- */
+  --ease-ressort: cubic-bezier(.3, 1.6, .5, 1);  /* survols « pop » : boutons, étiquettes */
+  --ease-doux: cubic-bezier(.2, .8, .2, 1);      /* dossiers, logo, zoom d'image */
+  --ease-glisse: cubic-bezier(.7, 0, .3, 1);     /* bandes de téléportation */
+  --ease-entete: cubic-bezier(.3, 1, .4, 1);     /* en-tête qui se cache/revient */
+  --ease-remplir: cubic-bezier(.6, 0, .3, 1);    /* surligneur, marges qui se tracent */
+  --t-rapide: .2s;   /* boutons */
+  --t-moyen: .3s;    /* en-tête, petites cartes */
+  --t-lent: .45s;    /* cartes dossiers */
+}
+
+/* ==========================================================================
+   COMPOSANTS COMMUNS (copiés à l'identique des pages de référence)
+   ========================================================================== */
+
+body { margin: 0; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+html, body { background: var(--encre); overflow-x: hidden; }
+a { color: var(--creme); }
+a:hover { color: var(--blanc); }
+x-dc { display: contents; }
+#haut { margin-left: auto !important; margin-right: auto !important; }
+
+/* Curseur maison : flèche crème cernée d'encre, ombre orange (pointeur : couleurs inversées) */
+html, body, body * { cursor: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2222%22%20height%3D%2222%22%20viewBox%3D%220%200%2034%2034%22%3E%3Cpolygon%20points%3D%223%2C3%203%2C27%2010%2C21%2015%2C31%2020%2C29%2015%2C19%2025%2C19%22%20transform%3D%22translate%283%203%29%22%20fill%3D%22%23FF5A1F%22/%3E%3Cpolygon%20points%3D%223%2C3%203%2C27%2010%2C21%2015%2C31%2020%2C29%2015%2C19%2025%2C19%22%20fill%3D%22%23F2EEE6%22%20stroke%3D%22%23121214%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22miter%22/%3E%3C/svg%3E") 3 3, auto !important; }
+a, a *, button, button *, label, select, summary, [role="button"], [style*="cursor: pointer"], [style*="cursor: pointer"] *, .chibi-btn, .btnz, .chap, .z { cursor: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2222%22%20height%3D%2222%22%20viewBox%3D%220%200%2034%2034%22%3E%3Cpolygon%20points%3D%223%2C3%203%2C27%2010%2C21%2015%2C31%2020%2C29%2015%2C19%2025%2C19%22%20transform%3D%22translate%283%203%29%22%20fill%3D%22%23F2EEE6%22/%3E%3Cpolygon%20points%3D%223%2C3%203%2C27%2010%2C21%2015%2C31%2020%2C29%2015%2C19%2025%2C19%22%20fill%3D%22%23FF5A1F%22%20stroke%3D%22%23121214%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22miter%22/%3E%3C/svg%3E") 3 3, pointer !important; }
+input[type="text"], input[type="email"], textarea { cursor: text !important; }
+
+/* Boutons penchés (nav, retour, chapitres) : se redressent et grossissent au survol */
+.btnz, .chap { display: inline-block; transition: transform var(--t-rapide) var(--ease-ressort), filter var(--t-rapide); }
+.btnz:hover, .chap:hover { transform: rotate(0deg) scale(1.12) !important; filter: brightness(1.1); }
+.btnz:active, .chap:active { transform: scale(0.94) !important; }
+
+/* Logo de l'en-tête */
+.logo-hd { transition: transform .4s var(--ease-doux); }
+.logo-hd:hover { transform: rotate(-8deg) scale(1.1); }
+
+/* Médias qui se redressent au survol (pages projets) */
+.z { transition: transform var(--t-lent) var(--ease-doux); }
+.z:hover { transform: rotate(0deg) scale(1.04) !important; z-index: 3; }
+
+/* Le chibi cliquable */
+.chibi-btn { transition: scale .12s var(--ease-ressort); }
+.chibi-btn:active { scale: 0.92; }
+
+/* En-tête qui se cache au scroll vers le bas et revient vers le haut (JS : initHeader) */
+.hd { transition: transform var(--t-moyen) var(--ease-entete), box-shadow var(--t-moyen); }
+.hd.hd-fixed { position: fixed !important; top: 0; left: 50% !important; margin-left: -720px !important; width: var(--page); box-sizing: border-box; background: var(--hd-fond, var(--encre)); z-index: 60 !important; box-shadow: var(--ombre-entete); transform: translateY(-110%); }
+.hd.hd-fixed.hd-show { transform: translateY(0); }
+.hd.hd-fixed.hd-instant { transition: none; }
+
+/* Transition « téléportation » (bandes penchées + étiquette) */
+.tp-ov { position: fixed; inset: 0; z-index: 9997; display: none; flex-direction: column; pointer-events: none; }
+.tp-ov.on { display: flex; pointer-events: auto; }
+.tp-band { flex: 1; transform: translateX(-102%) skewX(-12deg); transition: transform .32s var(--ease-glisse); transition-delay: var(--d); }
+.tp-ov.in .tp-band { transform: translateX(0) skewX(0); }
+.tp-ov.out .tp-band { transform: translateX(102%) skewX(-12deg); }
+.tp-lbl { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%) scale(.6) rotate(-4deg); font-family: var(--f-titre); font-size: 120px; line-height: 1; color: var(--tp-texte, var(--encre)); background: var(--tp-fond, var(--creme)); padding: 6px 34px; clip-path: var(--cut-label-tp); opacity: 0; white-space: nowrap; transition: opacity .15s, transform .25s var(--ease-ressort); }
+.tp-ov.in .tp-lbl { opacity: 1; transform: translate(-50%, -50%) scale(1) rotate(-2deg); transition-delay: .22s; }
+.tp-ov.out .tp-lbl { opacity: 0; transition-delay: 0s; }
+
+/* ==========================================================================
+   ANIMATIONS DE BASE (valeurs de l'accueil)
+   ========================================================================== */
+@keyframes bob { 0%, 100% { transform: translateY(0) rotate(-1deg); } 50% { transform: translateY(-12px) rotate(1deg); } }
+@keyframes walk { 0%, 100% { transform: translateY(0) rotate(-4deg); } 25% { transform: translateY(-10px) rotate(0deg); } 50% { transform: translateY(0) rotate(4deg); } 75% { transform: translateY(-10px) rotate(0deg); } }
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@keyframes marqueeR { from { transform: translateX(-50%); } to { transform: translateX(0); } }
+@keyframes wiggle { 0%, 100% { transform: rotate(-3deg); } 50% { transform: rotate(3deg); } }
+@keyframes drift { 0%, 100% { transform: rotate(-4deg) scale(1); } 50% { transform: rotate(3deg) scale(1.03); } }
+@keyframes float { 0%, 100% { transform: translateY(0) rotate(-4deg); } 50% { transform: translateY(-14px) rotate(-2deg); } }
+@keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.25; } }
+@keyframes slowzoom { 0%, 100% { transform: scale(1.08); } 50% { transform: scale(1.16); } }
