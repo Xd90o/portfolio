@@ -38,7 +38,7 @@ a{color:#F2EEE6}
 .stat{white-space:nowrap;transition:transform .25s cubic-bezier(.3,1.6,.5,1)}
 .stat:hover{transform:rotate(0deg) scale(1.08) !important}
 .hd{transition:transform .3s cubic-bezier(.3,1,.4,1),box-shadow .3s}
-.hd.hd-fixed{position:fixed !important;top:0;left:0;width:1440px;box-sizing:border-box;background:#0E0E10;z-index:60 !important;box-shadow:0 6px 0 rgba(0,0,0,.25);transform:translateY(-110%)}
+.hd.hd-fixed{position:fixed !important;top:0;left:0;width:1440px;box-sizing:border-box;background:#121214;z-index:60 !important;box-shadow:0 6px 0 rgba(0,0,0,.25);transform:translateY(-110%)}
 .hd.hd-fixed.hd-show{transform:translateY(0)}
 .hd.hd-fixed.hd-instant{transition:none}
 .tp-ov{position:fixed;inset:0;z-index:9997;display:none;flex-direction:column;pointer-events:none}
@@ -46,10 +46,10 @@ a{color:#F2EEE6}
 .tp-band{flex:1;transform:translateX(-102%) skewX(-12deg);transition:transform .32s cubic-bezier(.7,0,.3,1);transition-delay:var(--d)}
 .tp-ov.in .tp-band{transform:translateX(0) skewX(0)}
 .tp-ov.out .tp-band{transform:translateX(102%) skewX(-12deg)}
-.tp-lbl{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) scale(.6) rotate(-4deg);font-family:'Anton',sans-serif;font-size:120px;line-height:1;color:#0E0E10;background:#F2EEE6;padding:6px 34px;clip-path:polygon(4% 0,100% 0,96% 100%,0 100%);opacity:0;transition:opacity .15s,transform .25s cubic-bezier(.3,1.6,.5,1);white-space:nowrap}
+.tp-lbl{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) scale(.6) rotate(-4deg);font-family:'Anton',sans-serif;font-size:120px;line-height:1;color:#121214;background:#F2EEE6;padding:6px 34px;clip-path:polygon(4% 0,100% 0,96% 100%,0 100%);opacity:0;transition:opacity .15s,transform .25s cubic-bezier(.3,1.6,.5,1);white-space:nowrap}
 .tp-ov.in .tp-lbl{opacity:1;transform:translate(-50%,-50%) scale(1) rotate(-2deg);transition-delay:.22s}
 .tp-ov.out .tp-lbl{opacity:0;transition-delay:0s}
-html,body{background:#0E0E10;overflow-x:hidden}
+html,body{background:#121214;overflow-x:hidden}
 html,body,body *{cursor:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2222%22%20height%3D%2222%22%20viewBox%3D%220%200%2034%2034%22%3E%3Cpolygon%20points%3D%223%2C3%203%2C27%2010%2C21%2015%2C31%2020%2C29%2015%2C19%2025%2C19%22%20transform%3D%22translate%283%203%29%22%20fill%3D%22%23FF5A1F%22/%3E%3Cpolygon%20points%3D%223%2C3%203%2C27%2010%2C21%2015%2C31%2020%2C29%2015%2C19%2025%2C19%22%20fill%3D%22%23F2EEE6%22%20stroke%3D%22%23121214%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22miter%22/%3E%3C/svg%3E") 3 3, auto !important}
 a,a *,button,button *,[role="button"],.btnz,.chap{cursor:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2222%22%20height%3D%2222%22%20viewBox%3D%220%200%2034%2034%22%3E%3Cpolygon%20points%3D%223%2C3%203%2C27%2010%2C21%2015%2C31%2020%2C29%2015%2C19%2025%2C19%22%20transform%3D%22translate%283%203%29%22%20fill%3D%22%23F2EEE6%22/%3E%3Cpolygon%20points%3D%223%2C3%203%2C27%2010%2C21%2015%2C31%2020%2C29%2015%2C19%2025%2C19%22%20fill%3D%22%23FF5A1F%22%20stroke%3D%22%23121214%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22miter%22/%3E%3C/svg%3E") 3 3, pointer !important}
 
@@ -69,12 +69,12 @@ a,a *,button,button *,[role="button"],.btnz,.chap{cursor:url("data:image/svg+xml
 .vc-play{position:absolute;left:50%;top:50%;width:78px;height:54px;margin:-27px 0 0 -39px;background:#D7263D;color:#FFFFFF;display:flex;align-items:center;justify-content:center;font-size:26px;clip-path:polygon(8% 0,100% 6%,92% 100%,0 94%);opacity:0;transform:scale(.6) rotate(-6deg);transition:opacity .2s,transform .25s cubic-bezier(.3,1.6,.5,1)}
 .vc-play.sm{width:50px;height:36px;margin:-18px 0 0 -25px;font-size:16px}
 .vc:hover .vc-play,.sc:hover .vc-play{opacity:1;transform:scale(1) rotate(-3deg)}
-.vc-dur{position:absolute;right:10px;bottom:10px;background:#0E0E10;color:#F2EEE6;font-size:12px;font-weight:700;padding:3px 7px;letter-spacing:.06em}
+.vc-dur{position:absolute;right:10px;bottom:10px;background:#121214;color:#F2EEE6;font-size:12px;font-weight:700;padding:3px 7px;letter-spacing:.06em}
 .vc-info{display:flex;flex-direction:column;gap:6px}
 .vc-meta{font-size:11px;letter-spacing:.12em;color:#A9A49B;font-weight:700}
 .vc-t{font-family:'Anton',sans-serif;font-size:26px;line-height:1.05}
 .vc.mid .vc-t,.vc.mid3 .vc-t{font-family:'Space Mono',monospace;font-weight:700;font-size:13px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.tg-m{align-self:flex-start;background:#F2EEE6;color:#0E0E10;font-size:11px;font-weight:700;letter-spacing:.1em;padding:3px 9px;clip-path:polygon(0 0,100% 0,94% 100%,0 100%)}
+.tg-m{align-self:flex-start;background:#F2EEE6;color:#121214;font-size:11px;font-weight:700;letter-spacing:.1em;padding:3px 9px;clip-path:polygon(0 0,100% 0,94% 100%,0 100%)}
 .sl .tg-m{background:#C4B5FD;color:#1C0B3A}
 .sc{display:flex;flex-direction:column;gap:7px;text-decoration:none;color:inherit;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
 .sc:hover{transform:rotate(0deg) scale(1.06) !important;z-index:3}
@@ -97,7 +97,7 @@ a,a *,button,button *,[role="button"],.btnz,.chap{cursor:url("data:image/svg+xml
 .slot-p{font-family:'Anton',sans-serif;font-size:70px;line-height:.9}
 .slot-t{font-family:'Anton',sans-serif;font-size:26px}
 .slot-s{font-size:11px;font-weight:700;letter-spacing:.14em;color:#7FD8CF}
-.bubble{background:#F2EEE6;color:#0E0E10;padding:12px 16px;font-family:'Gochi Hand',cursive;font-size:21px;line-height:1.12;clip-path:polygon(0 0,100% 0,100% 100%,8% 100%,0 80%)}
+.bubble{background:#F2EEE6;color:#121214;padding:12px 16px;font-family:'Gochi Hand',cursive;font-size:21px;line-height:1.12;clip-path:polygon(0 0,100% 0,100% 100%,8% 100%,0 80%)}
 .chibi{animation:bob 3s ease-in-out infinite;object-fit:contain;display:block}
 .chibi-b{transition:scale .2s}
 .chibi-b:hover{scale:1.08}
@@ -114,11 +114,11 @@ a,a *,button,button *,[role="button"],.btnz,.chap{cursor:url("data:image/svg+xml
 .yt-ov.on{display:flex}
 .yt-win{display:flex;flex-direction:column;gap:12px;animation:pop .3s cubic-bezier(.3,1.6,.5,1)}
 .yt-bar{display:flex;align-items:center;justify-content:space-between;gap:20px;background:#D7263D;color:#FFFFFF;padding:8px 14px;font-size:12px;font-weight:700;letter-spacing:.12em}
-.yt-x{appearance:none;border:0;background:#0E0E10;color:#F2EEE6;font-family:'Space Mono',monospace;font-weight:700;font-size:13px;padding:4px 12px}
+.yt-x{appearance:none;border:0;background:#121214;color:#F2EEE6;font-family:'Space Mono',monospace;font-weight:700;font-size:13px;padding:4px 12px}
 .yt-frame{background:#000;position:relative;box-shadow:10px 10px 0 #D7263D}
 .yt-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .yt-fb{display:flex;align-items:center;justify-content:space-between;gap:16px;font-size:12px;color:#A9A49B;letter-spacing:.06em}
-.yt-open{background:#F2EEE6;color:#0E0E10;text-decoration:none;font-family:'Anton',sans-serif;font-size:18px;padding:7px 18px;clip-path:polygon(6% 0,100% 0,94% 100%,0 100%)}
+.yt-open{background:#F2EEE6;color:#121214;text-decoration:none;font-family:'Anton',sans-serif;font-size:18px;padding:7px 18px;clip-path:polygon(6% 0,100% 0,94% 100%,0 100%)}
 .ytb-float{animation:ytfloat 4.2s ease-in-out infinite}
 @keyframes ytfloat{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-26px) rotate(2deg)}}
 .ytb-d{position:absolute;inset:0;clip-path:polygon(6% 0,100% 4%,94% 100%,0 96%)}
@@ -160,7 +160,7 @@ a,a *,button,button *,[role="button"],.btnz,.chap{cursor:url("data:image/svg+xml
 <body>
 <x-dc>
 
-<div id="haut" data-dc-ref="{{rootRef}}" style="width: 1440px; min-height: 12200px; background: #0E0E10; color: #F2EEE6; font-family: 'Space Mono', monospace; overflow: hidden; position: relative; display: flex; flex-direction: column">
+<div id="haut" data-dc-ref="{{rootRef}}" style="width: 1440px; min-height: 12200px; background: #121214; color: #F2EEE6; font-family: 'Space Mono', monospace; overflow: hidden; position: relative; display: flex; flex-direction: column">
 
 <div data-dc-ref="{{hdWrapRef}}" class="hd-wrap">
 <header data-dc-ref="{{hdRef}}" class="hd" style="display: flex; align-items: center; justify-content: space-between; padding: 26px 48px; position: relative; z-index: 5">
@@ -187,7 +187,7 @@ a,a *,button,button *,[role="button"],.btnz,.chap{cursor:url("data:image/svg+xml
 <p style="position: absolute; left: 52px; top: 346px; margin: 0; width: 700px; font-size: 16px; line-height: 1.65; color: #D8D3C9">J'ai monté <b style="color: #FFFFFF">toutes</b> les vidéos de deux chaînes, sans exception : les longues, les shorts, tout. Ma chaîne Roomaaain d'abord, puis celle de Sliman, où j'ai appris le métier un dimanche après l'autre. Chaque vidéo est là, de la plus récente à la plus ancienne.</p>
 <div style="position: absolute; left: 52px; top: 500px; display: flex; gap: 14px">
 <div class="stat" style="background: #D7263D; color: #FFFFFF; padding: 14px 22px; transform: rotate(-2deg); clip-path: polygon(0 0, 100% 0, 94% 100%, 0 100%)"><div style="font-family: 'Anton', sans-serif; font-size: 58px; line-height: 1">80</div><div style="font-size: 11px; font-weight: 700; letter-spacing: 0.12em">VIDÉOS MONTÉES</div></div>
-<div class="stat" style="background: #F2EEE6; color: #0E0E10; padding: 14px 22px; transform: rotate(1.5deg); clip-path: polygon(6% 0, 100% 0, 100% 100%, 0 100%)"><div style="font-family: 'Anton', sans-serif; font-size: 58px; line-height: 1">2</div><div style="font-size: 11px; font-weight: 700; letter-spacing: 0.12em">CHAÎNES</div></div>
+<div class="stat" style="background: #F2EEE6; color: #121214; padding: 14px 22px; transform: rotate(1.5deg); clip-path: polygon(6% 0, 100% 0, 100% 100%, 0 100%)"><div style="font-family: 'Anton', sans-serif; font-size: 58px; line-height: 1">2</div><div style="font-size: 11px; font-weight: 700; letter-spacing: 0.12em">CHAÎNES</div></div>
 <div class="stat" style="background: #8B5CF6; color: #1C0B3A; padding: 14px 22px; transform: rotate(-1deg); clip-path: polygon(0 0, 100% 0, 100% 100%, 6% 100%)"><div style="font-family: 'Anton', sans-serif; font-size: 58px; line-height: 1">175 H+</div><div style="font-size: 11px; font-weight: 700; letter-spacing: 0.12em">DE MONTAGE CHRONO.</div></div>
 <div class="stat" style="background: #2EC4B6; color: #04201D; padding: 14px 22px; transform: rotate(2deg); clip-path: polygon(0 0, 94% 0, 100% 100%, 0 100%)"><div style="font-family: 'Anton', sans-serif; font-size: 58px; line-height: 1">2022</div><div style="font-size: 11px; font-weight: 700; letter-spacing: 0.12em">→ 2026</div></div>
 </div>
@@ -196,7 +196,7 @@ a,a *,button,button *,[role="button"],.btnz,.chap{cursor:url("data:image/svg+xml
 <a class="chap" href="#sl" data-dc-onclick="{{go.sl}}" style="background: #8B5CF6; color: #1C0B3A; text-decoration: none; font-family: 'Anton', sans-serif; font-size: 24px; padding: 10px 24px; clip-path: polygon(6% 0, 100% 0, 94% 100%, 0 100%); transform: rotate(1deg)">02 SLIMAN</a>
 <a class="chap" href="#inde" data-dc-onclick="{{go.inde}}" style="background: #2EC4B6; color: #04201D; text-decoration: none; font-family: 'Anton', sans-serif; font-size: 24px; padding: 10px 24px; clip-path: polygon(6% 0, 100% 0, 100% 100%, 0 100%); transform: rotate(-1deg)">03 VIDÉOS INDÉ</a>
 </div>
-<div style="position: absolute; left: 670px; top: -6px; width: 840px; height: 840px; border-radius: 50%; background: repeating-conic-gradient(#D7263D 0deg 15deg, #0E0E10 15deg 30deg); opacity: 0.22; -webkit-mask-image: radial-gradient(circle, #000 18%, rgba(0,0,0,.6) 40%, transparent 68%); mask-image: radial-gradient(circle, #000 18%, rgba(0,0,0,.6) 40%, transparent 68%); animation: spin 40s linear infinite"></div>
+<div style="position: absolute; left: 670px; top: -6px; width: 840px; height: 840px; border-radius: 50%; background: repeating-conic-gradient(#D7263D 0deg 15deg, #121214 15deg 30deg); opacity: 0.22; -webkit-mask-image: radial-gradient(circle, #000 18%, rgba(0,0,0,.6) 40%, transparent 68%); mask-image: radial-gradient(circle, #000 18%, rgba(0,0,0,.6) 40%, transparent 68%); animation: spin 40s linear infinite"></div>
 <div class="ytb-float" style="position: absolute; left: 970px; top: 330px; width: 240px; height: 168px; z-index: 1">
 <div class="ytb-d" style="background: #5A0B16; transform: translate(18px, 18px)"></div>
 <div class="ytb-d" style="background: #8E1426; transform: translate(9px, 9px)"></div>
@@ -211,8 +211,8 @@ a,a *,button,button *,[role="button"],.btnz,.chap{cursor:url("data:image/svg+xml
 </section>
 
 <section aria-hidden="true" style="position: relative; height: 150px">
-<div style="position: absolute; left: -40px; right: -40px; top: 30px; height: 26px; transform: rotate(-2deg); background: repeating-linear-gradient(-45deg, #D7263D 0 22px, #0E0E10 22px 44px)"></div>
-<div style="position: absolute; left: -40px; right: -40px; top: 62px; height: 52px; transform: rotate(-2deg); background: #F2EEE6; color: #0E0E10; overflow: hidden; display: flex; align-items: center">
+<div style="position: absolute; left: -40px; right: -40px; top: 30px; height: 26px; transform: rotate(-2deg); background: repeating-linear-gradient(-45deg, #D7263D 0 22px, #121214 22px 44px)"></div>
+<div style="position: absolute; left: -40px; right: -40px; top: 62px; height: 52px; transform: rotate(-2deg); background: #F2EEE6; color: #121214; overflow: hidden; display: flex; align-items: center">
 <div style="display: flex; gap: 40px; white-space: nowrap; font-family: 'Anton', sans-serif; font-size: 30px; width: max-content; animation: marquee 28s linear infinite">
 <span>MONTÉ PAR ROMAIN ✦ CHAQUE VIDÉO ✦ CHAQUE SHORT ✦ SANS EXCEPTION ✦ MONTÉ PAR ROMAIN ✦ CHAQUE VIDÉO ✦ CHAQUE SHORT ✦ SANS EXCEPTION ✦</span><span>MONTÉ PAR ROMAIN ✦ CHAQUE VIDÉO ✦ CHAQUE SHORT ✦ SANS EXCEPTION ✦ MONTÉ PAR ROMAIN ✦ CHAQUE VIDÉO ✦ CHAQUE SHORT ✦ SANS EXCEPTION ✦</span>
 </div>
@@ -228,7 +228,7 @@ a,a *,button,button *,[role="button"],.btnz,.chap{cursor:url("data:image/svg+xml
 </div>
 <div style="display: flex; gap: 12px; margin-bottom: 18px">
 <div class="stat" style="background: #D7263D; color: #FFFFFF; padding: 12px 20px; transform: rotate(-2deg)"><div style="font-family: 'Anton', sans-serif; font-size: 46px; line-height: 1">6</div><div style="font-size: 11px; font-weight: 700; letter-spacing: 0.12em">VIDÉOS</div></div>
-<div class="stat" style="background: #F2EEE6; color: #0E0E10; padding: 12px 20px; transform: rotate(1.5deg)"><div style="font-family: 'Anton', sans-serif; font-size: 46px; line-height: 1">25</div><div style="font-size: 11px; font-weight: 700; letter-spacing: 0.12em">SHORTS</div></div>
+<div class="stat" style="background: #F2EEE6; color: #121214; padding: 12px 20px; transform: rotate(1.5deg)"><div style="font-family: 'Anton', sans-serif; font-size: 46px; line-height: 1">25</div><div style="font-size: 11px; font-weight: 700; letter-spacing: 0.12em">SHORTS</div></div>
 <div class="stat" style="background: #1C1C20; color: #F2EEE6; padding: 12px 20px; transform: rotate(-1deg); border: 2px solid #D7263D"><div style="font-family: 'Anton', sans-serif; font-size: 46px; line-height: 1">50 H</div><div style="font-size: 11px; font-weight: 700; letter-spacing: 0.12em">CHRONO. SUR 6 VIDÉOS</div></div>
 </div>
 </div>
@@ -265,7 +265,7 @@ a,a *,button,button *,[role="button"],.btnz,.chap{cursor:url("data:image/svg+xml
 </section>
 
 <section aria-hidden="true" style="position: relative; height: 150px">
-<div style="position: absolute; left: -40px; right: -40px; top: 30px; height: 26px; transform: rotate(2deg); background: repeating-linear-gradient(-45deg, #8B5CF6 0 22px, #0E0E10 22px 44px)"></div>
+<div style="position: absolute; left: -40px; right: -40px; top: 30px; height: 26px; transform: rotate(2deg); background: repeating-linear-gradient(-45deg, #8B5CF6 0 22px, #121214 22px 44px)"></div>
 <div style="position: absolute; left: -40px; right: -40px; top: 62px; height: 52px; transform: rotate(2deg); background: #8B5CF6; color: #1C0B3A; overflow: hidden; display: flex; align-items: center">
 <div style="display: flex; gap: 40px; white-space: nowrap; font-family: 'Anton', sans-serif; font-size: 30px; width: max-content; animation: marquee 30s linear infinite">
 <span>1 VIDÉO TOUS LES DIMANCHES ✦ SLIMAN ✦ 2022 → 2024 ✦ 49 VIDÉOS MONTÉES ✦ HORREUR ✦ MARIO ✦ ROBLOX ✦ MINECRAFT ✦</span><span>1 VIDÉO TOUS LES DIMANCHES ✦ SLIMAN ✦ 2022 → 2024 ✦ 49 VIDÉOS MONTÉES ✦ HORREUR ✦ MARIO ✦ ROBLOX ✦ MINECRAFT ✦</span>
@@ -298,7 +298,7 @@ a,a *,button,button *,[role="button"],.btnz,.chap{cursor:url("data:image/svg+xml
 <div class="grid8"><a class="sc" href="https://www.youtube.com/shorts/NBwqxQBSu-4" target="_blank" rel="noopener" data-yt="NBwqxQBSu-4" data-s="1" data-t="aaah goal 💀" style="--c:#8B5CF6;--k:#1C0B3A;transform:rotate(0.77deg)"><div class="sc-th"><div class="vc-ph"><span class="ph-n">#11</span><span class="ph-g sm">SHORT</span></div><img class="vc-img" src="/assets/th_56.webp" alt="" loading="lazy"><span class="vc-play sm">▶</span></div><div class="sc-meta">2024 · 26 VUES</div><div class="sc-t">aaah goal 💀</div></a><a class="sc" href="https://www.youtube.com/shorts/noVo5Lvec4o" target="_blank" rel="noopener" data-yt="noVo5Lvec4o" data-s="1" data-t="Valorant n&#x27;est pas fait pour tous le monde..." style="--c:#1C0B3A;--k:#C4B5FD;transform:rotate(-0.63deg)"><div class="sc-th"><div class="vc-ph"><span class="ph-n">#10</span><span class="ph-g sm">SHORT</span></div><img class="vc-img" src="/assets/th_73.webp" alt="" loading="lazy"><span class="vc-play sm">▶</span></div><div class="sc-meta">2024 · 107 VUES</div><div class="sc-t">Valorant n&#x27;est pas fait pour tous le monde...</div></a><a class="sc" href="https://www.youtube.com/shorts/sVshVABmSXM" target="_blank" rel="noopener" data-yt="sVshVABmSXM" data-s="1" data-t="Ceci est l&#x27;Amérique 💀💀🔥" style="--c:#F2EEE6;--k:#6D28D9;transform:rotate(0.42deg)"><div class="sc-th"><div class="vc-ph"><span class="ph-n">#09</span><span class="ph-g sm">SHORT</span></div><img class="vc-img" src="/assets/th_76.webp" alt="" loading="lazy"><span class="vc-play sm">▶</span></div><div class="sc-meta">2024 · 126 VUES</div><div class="sc-t">Ceci est l&#x27;Amérique 💀💀🔥</div></a><a class="sc" href="https://www.youtube.com/shorts/86-MyxbMNiE" target="_blank" rel="noopener" data-yt="86-MyxbMNiE" data-s="1" data-t="CE JEU FAIT SUPER PEUR DISPO EN ENTIER !" style="--c:#FFC21A;--k:#3B1E6E;transform:rotate(0.9099999999999999deg)"><div class="sc-th"><div class="vc-ph"><span class="ph-n">#08</span><span class="ph-g sm">SHORT</span></div><img class="vc-img" src="/assets/th_48.webp" alt="" loading="lazy"><span class="vc-play sm">▶</span></div><div class="sc-meta">3 AVR. 2024 · 107 VUES</div><div class="sc-t">CE JEU FAIT SUPER PEUR DISPO EN ENTIER !</div></a><a class="sc" href="https://www.youtube.com/shorts/KagBn0G8ZB4" target="_blank" rel="noopener" data-yt="KagBn0G8ZB4" data-s="1" data-t="Ce jeu fait ultra peur dispo en entier ! 😲" style="--c:#8B5CF6;--k:#1C0B3A;transform:rotate(-0.48999999999999994deg)"><div class="sc-th"><div class="vc-ph"><span class="ph-n">#07</span><span class="ph-g sm">SHORT</span></div><img class="vc-img" src="/assets/th_53.webp" alt="" loading="lazy"><span class="vc-play sm">▶</span></div><div class="sc-meta">27 MARS 2024 · 58 VUES</div><div class="sc-t">Ce jeu fait ultra peur dispo en entier ! 😲</div></a><a class="sc" href="https://www.youtube.com/shorts/oDEaHRay5H8" target="_blank" rel="noopener" data-yt="oDEaHRay5H8" data-s="1" data-t="PARIS SUR FORTNITE 🚇 Dispo en entier !" style="--c:#1C0B3A;--k:#C4B5FD;transform:rotate(-0.84deg)"><div class="sc-th"><div class="vc-ph"><span class="ph-n">#06</span><span class="ph-g sm">SHORT</span></div><img class="vc-img" src="/assets/th_74.webp" alt="" loading="lazy"><span class="vc-play sm">▶</span></div><div class="sc-meta">10 JANV. 2024 · 591 VUES</div><div class="sc-t">PARIS SUR FORTNITE 🚇 Dispo en entier !</div></a><a class="sc" href="https://www.youtube.com/shorts/Z5W7z9HH3tQ" target="_blank" rel="noopener" data-yt="Z5W7z9HH3tQ" data-s="1" data-t="Le RoadTrip de CapitaineDesToads ! (Part.2)" style="--c:#F2EEE6;--k:#6D28D9;transform:rotate(0.5599999999999999deg)"><div class="sc-th"><div class="vc-ph"><span class="ph-n">#05</span><span class="ph-g sm">SHORT</span></div><img class="vc-img" src="/assets/th_64.webp" alt="" loading="lazy"><span class="vc-play sm">▶</span></div><div class="sc-meta">6 DÉC. 2023 · 111 VUES</div><div class="sc-t">Le RoadTrip de CapitaineDesToads ! (Part.2)</div></a><a class="sc" href="https://www.youtube.com/shorts/E38Z0Lb6hWE" target="_blank" rel="noopener" data-yt="E38Z0Lb6hWE" data-s="1" data-t="Le RoadTrip de CapitaineDesToads !!" style="--c:#FFC21A;--k:#3B1E6E;transform:rotate(-0.35deg)"><div class="sc-th"><div class="vc-ph"><span class="ph-n">#04</span><span class="ph-g sm">SHORT</span></div><img class="vc-img" src="/assets/th_52.webp" alt="" loading="lazy"><span class="vc-play sm">▶</span></div><div class="sc-meta">10 OCT. 2023 · 563 VUES</div><div class="sc-t">Le RoadTrip de CapitaineDesToads !!</div></a><a class="sc" href="https://www.youtube.com/shorts/kG8tDNn7Ux4" target="_blank" rel="noopener" data-yt="kG8tDNn7Ux4" data-s="1" data-t="4 jeux d&#x27;horreur qui ne font pas peur en entier !!" style="--c:#8B5CF6;--k:#1C0B3A;transform:rotate(0.77deg)"><div class="sc-th"><div class="vc-ph"><span class="ph-n">#03</span><span class="ph-g sm">SHORT</span></div><img class="vc-img" src="/assets/th_70.webp" alt="" loading="lazy"><span class="vc-play sm">▶</span></div><div class="sc-meta">2 AOÛT 2023 · 210 VUES</div><div class="sc-t">4 jeux d&#x27;horreur qui ne font pas peur en entier !!</div></a><a class="sc" href="https://www.youtube.com/shorts/uLI1zTEfgfo" target="_blank" rel="noopener" data-yt="uLI1zTEfgfo" data-s="1" data-t="Valord à un problémes dispo en entier !" style="--c:#1C0B3A;--k:#C4B5FD;transform:rotate(-0.63deg)"><div class="sc-th"><div class="vc-ph"><span class="ph-n">#02</span><span class="ph-g sm">SHORT</span></div><img class="vc-img" src="/assets/th_77.webp" alt="" loading="lazy"><span class="vc-play sm">▶</span></div><div class="sc-meta">19 JUIL. 2023 · 190 VUES</div><div class="sc-t">Valord à un problémes dispo en entier !</div></a><a class="sc" href="https://www.youtube.com/shorts/lc1MG2VfKko" target="_blank" rel="noopener" data-yt="lc1MG2VfKko" data-s="1" data-t="Mami et malade dispo en entier !" style="--c:#F2EEE6;--k:#6D28D9;transform:rotate(0.42deg)"><div class="sc-th"><div class="vc-ph"><span class="ph-n">#01</span><span class="ph-g sm">SHORT</span></div><img class="vc-img" src="/assets/th_72.webp" alt="" loading="lazy"><span class="vc-play sm">▶</span></div><div class="sc-meta">12 JUIL. 2023 · 69 VUES</div><div class="sc-t">Mami et malade dispo en entier !</div></a></div>
 </section>
 
-<section aria-hidden="true" style="position: relative; height: 150px; background: linear-gradient(180deg, #120A22 0%, #0E0E10 100%)">
+<section aria-hidden="true" style="position: relative; height: 150px; background: linear-gradient(180deg, #120A22 0%, #121214 100%)">
 <div style="position: absolute; left: -40px; right: -40px; top: 62px; height: 52px; transform: rotate(-1.5deg); background: #2EC4B6; color: #04201D; overflow: hidden; display: flex; align-items: center">
 <div style="display: flex; gap: 40px; white-space: nowrap; font-family: 'Anton', sans-serif; font-size: 30px; width: max-content; animation: marquee 26s linear infinite">
 <span>VIDÉOS INDÉ ✦ MONTAGES UNIQUES ✦ POUR D'AUTRES CRÉATEURS ✦ EN COURS D'AJOUT ✦</span><span>VIDÉOS INDÉ ✦ MONTAGES UNIQUES ✦ POUR D'AUTRES CRÉATEURS ✦ EN COURS D'AJOUT ✦</span>
@@ -341,7 +341,7 @@ a,a *,button,button *,[role="button"],.btnz,.chap{cursor:url("data:image/svg+xml
 </div>
 </div>
 
-<div data-dc-ref="{{tpRef}}" class="tp-ov" aria-hidden="true"><div class="tp-band" style="background: #F2EEE6; --d: 0.000s"></div><div class="tp-band" style="background: #0E0E10; --d: 0.035s"></div><div class="tp-band" style="background: #D7263D; --d: 0.070s"></div><div class="tp-band" style="background: #1C1C20; --d: 0.105s"></div><div class="tp-band" style="background: #8B5CF6; --d: 0.140s"></div><div class="tp-band" style="background: #2EC4B6; --d: 0.175s"></div><div class="tp-band" style="background: #0E0E10; --d: 0.210s"></div><div data-dc-ref="{{tpLblRef}}" class="tp-lbl"></div></div>
+<div data-dc-ref="{{tpRef}}" class="tp-ov" aria-hidden="true"><div class="tp-band" style="background: #F2EEE6; --d: 0.000s"></div><div class="tp-band" style="background: #121214; --d: 0.035s"></div><div class="tp-band" style="background: #D7263D; --d: 0.070s"></div><div class="tp-band" style="background: #1C1C20; --d: 0.105s"></div><div class="tp-band" style="background: #8B5CF6; --d: 0.140s"></div><div class="tp-band" style="background: #2EC4B6; --d: 0.175s"></div><div class="tp-band" style="background: #121214; --d: 0.210s"></div><div data-dc-ref="{{tpLblRef}}" class="tp-lbl"></div></div>
 </div>
 </x-dc>
 <script src="/assets/dc.js?v=8631a274"></script>

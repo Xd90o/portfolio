@@ -12,7 +12,7 @@
 - **But** : supprimer **tous** les écarts de DA listés dans `docs/problemes.md` section A, le plus tôt possible.
 - **Référence** : l'accueil et Solo (`design.md`). Les autres pages restent très bien : on corrige les écarts, on ne refait pas les pages.
 - **Méthode** : une page à la fois, capture avant/après dans `docs/references/`, `/da-check` sur la page, puis passage des lignes à ✅ dans `problemes.md`.
-- **Décisions à prendre avec Romain d'abord** (lignes 💬) : Archivo sur RFX (DA-01), `#F3EEE2` du Book scolaire (DA-10), fond `#0E0E10` de YouTube (DA-13), les rouges (DA-24), le bleu du Book scolaire (DA-25), ombre bleue de l'en-tête RFX (DA-33), lueur de Chibi (DA-39), « Futboll » (DA-51).
+- **Décisions prises le 2026-12-12** (voir Journal de `problemes.md`). Restent à trancher : les rouges de FC Suspect / YouTube / Chibi (DA-24), les arrondis du Labo de Ma DA (DA-37), « DOSSIER ?? / 08 » de la 404 (DA-52).
 
 ### 2. Brancher les anciennes pages sur `assets/da.css`
 - **But** : que les composants communs (curseur, boutons, en-tête, téléportation, couleurs) viennent d'**un seul** fichier, pour que la DA ne puisse plus dériver.
@@ -45,7 +45,8 @@
 
 ### Grande correction de la DA (idée validée n°1) — commencée le 2026-12-12
 - **Lot 1 fait** (sans décision nécessaire) : DA-12, DA-14, DA-16, DA-17, DA-30, DA-31, DA-50.
-- **Prochain lot** : les quasi-doublons restants (DA-11, DA-15, DA-18 à DA-23), la bulle du Book scolaire (DA-34), puis les lignes 💬 une fois que Romain a tranché.
+- **Lot 2 fait** (décisions de Romain du 2026-12-12) : DA-01, DA-10, DA-13, DA-25, DA-26, DA-32, DA-33, DA-39, DA-51.
+- **Prochain lot** : les quasi-doublons restants (DA-11, DA-15, DA-18 à DA-23), la bulle du Book scolaire (DA-34), les coins arrondis (DA-38), puis DA-24 (rouges de FC Suspect) et DA-37 / DA-52 (à confirmer).
 
 ### Panicore IRL — dossier 06 (en construction)
 - Dernier projet de Romain, « le plus travaillé » d'après le chibi. Sortie annoncée « JANV. / FÉV. » sur l'accueil.

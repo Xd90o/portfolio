@@ -86,8 +86,8 @@ On ne pose jamais du noir pur sur une couleur : on utilise une **encre teintée*
 | `#FFE45C` | `--surligneur` | Surlignage qui se trace au survol (bande Book scolaire) |
 | `rgba(255,246,200,.85)` | `--scotch` | Bande de scotch |
 
-> ⚠️ Deux rouges coexistent sur l'accueil (`#E8302A` et `#E63946`). En attendant la décision
-> (voir `problemes.md`), chacun garde **strictement** le rôle ci-dessus. Pas de troisième rouge.
+> Deux rouges coexistent sur l'accueil (`#E8302A` et `#E63946`) : **validé par Romain le 2026-12-12**.
+> Chacun garde **strictement** le rôle ci-dessus. Pas de troisième rouge (hors rouge d'univers YouTube).
 
 ### 2.5 Les couleurs de chaque univers
 
@@ -101,11 +101,11 @@ construit sa palette **autour de cette couleur**, avec ses fonds et ses encres t
 | **Solo — Dark Trip** | violet nuit `#0D0828` | `#05040F`, `#7A3CFF`, `#B79BFF`, `#8E96FF`, `#DCDFFF`, `#C9CCF0`, `#05061A` |
 | **Solo — page** | fond `#050505` | en-tête fixe `#050505` |
 | **FC Suspect** | carte `#3A1408`, étiquette jaune `#FFC21A` | voir la page (oranges `#F7931E`, `#F26A10`, crème `#FFF1DE`, fond `#140A07`) |
-| **Chaînes YouTube** | rouge `#D7263D` | voir la page |
-| **Real Futbol X** | bleu nuit `#0B1A3A`, étiquette `#5B8CFF` | voir la page (bleu RFX `#2B5BFF`, nommé sur « Ma DA ») |
-| **Univers chibi** | rose `#FF8FCB` | encre rose `#2A0A22` |
+| **Chaînes YouTube** | rouge `#D7263D` | fond encre `#121214` (pas de noir « à part ») |
+| **Real Futbol X** | bleu nuit `#0B1A3A`, étiquette `#5B8CFF` | bleu RFX `#2B5BFF` (nommé sur « Ma DA ») ; en-tête fixe avec ombre dure bleue `0 4px 0 #2B5BFF` (validé 2026-12-12) ; police d'univers Archivo (§3) |
+| **Univers chibi** | rose `#FF8FCB` | encre rose `#2A0A22` ; lueur de lampe (§6) |
 | **Panicore IRL** | sable `#2A2019` | texte `#E0C2A0`, motif `#3A2D22` / `#33271E` |
-| **Book scolaire** | crème `#F2EEE6` + bleu stylo `#3A63D8` | papier scolaire `#F3EEE2` (nommé sur « Ma DA »), rouge marge `#E63946` |
+| **Book scolaire** | crème `#F2EEE6` + bleu stylo `#3A63D8` | rouge marge `#E63946`. Le papier est la **crème** (l'ancien `#F3EEE2` était un écart, corrigé le 2026-12-12) |
 | **Book pro** | carte `#1C1C20`, bord crème, rayures orange `#FF5A1F` | — |
 | **Ma DA** | papier `#EFE6D4` | — |
 
@@ -116,7 +116,7 @@ documentées page par page dans [`pages.md`](pages.md). Leurs quasi-doublons son
 
 ## 3. Typographies
 
-Chargement (accueil, à copier tel quel ; ajouter `IM+Fell+English+SC` seulement sur Solo) :
+Chargement (accueil, à copier tel quel ; ajouter `IM+Fell+English+SC` seulement sur Solo, `Archivo:wdth,wght@100..125,700..900` seulement sur RFX) :
 
 ```html
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -131,6 +131,7 @@ Chargement (accueil, à copier tel quel ; ajouter `IM+Fell+English+SC` seulement
 | **Gochi Hand** | `--f-note` | Notes « au feutre » : bulles du chibi, petites annotations | Phrases normales (pas en capitales, sauf cri du chibi) |
 | **Pirata One** | `--f-darktrip` | Univers Dark Trip | **Réservée à Solo** (et à la carte Solo de l'accueil) |
 | **IM Fell English SC** | `--f-risk` | Titre du chapitre « Risk » | **Réservée à Solo** |
+| **Archivo** (large, 900) | `--f-rfx` | Titres `.wide` et étiquette de téléportation de Real Futbol X | **Réservée à RFX** : `font-stretch:125%; font-weight:900`, capitales. Police d'univers validée par Romain le 2026-12-12 |
 
 Aucune autre police. Pas de police système visible (Arial n'apparaît que volontairement, comme
 « carte toute plate » avant les règles, dans le Labo de « Ma DA »).
@@ -225,7 +226,8 @@ téléphone du Dark Trip (`34px` / `22px`), disque vinyle.
 - **Bordures** : « polaroid » `border: 6px solid #F2EEE6` sur les petites photos posées ;
   `2px solid #121214` sur fond clair ; tags Solo `1.5px solid #F2EEE6`.
 - **Lueurs floues** : **uniquement** comme effet de lumière d'un univers, comme sur les pages de
-  référence (néon vert de Green Boy, violet du Dark Trip, diplôme doré). Jamais comme ombre « par
+  référence (néon vert de Green Boy, violet du Dark Trip, diplôme doré) et sur la page Chibi
+  (effet de lampe `0 0 90px 24px` + `inset`, validé le 2026-12-12). Jamais comme ombre « par
   défaut » d'une carte ou d'un bouton.
 - **Textures** : trame de points papier `radial-gradient(rgba(120,90,50,.12) 1px, transparent 1.4px)`
   taille 8px ; grain SVG `feTurbulence` à 12 % d'opacité (Solo, chapitre Risk).
@@ -499,3 +501,4 @@ Avant de toucher au visuel : regarder les captures de [`docs/references/`](refer
 ---
 
 *Dernière mise à jour : 2026-12-12 — création du document (extraction de index.html, solo.html, da.html).*
+*2026-12-12 — décisions de Romain : Archivo = police d'univers RFX, ombre bleue de l'en-tête RFX, lueur de lampe Chibi, deux rouges de l'accueil gardés ; papier scolaire = crème ; fond YouTube = encre ; bleu Book scolaire = `#3A63D8`.*

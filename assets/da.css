@@ -53,7 +53,7 @@
   --u-darktrip: #0D0828;      --u-darktrip-accent: #B79BFF; --u-darktrip-pale: #DCDFFF;
   --u-fcs: #3A1408;           --u-fcs-label: #FFC21A;    --u-fcs-label-texte: #2A1A00;
   --u-youtube: #D7263D;
-  --u-rfx: #0B1A3A;
+  --u-rfx: #0B1A3A;           --u-rfx-bleu: #2B5BFF;   /* ombre de l'en-tête RFX : 0 4px 0 var(--u-rfx-bleu) */
   --u-chibi: #FF8FCB;         --u-chibi-texte: #2A0A22;
   --u-panicore: #2A2019;      --u-panicore-texte: #E0C2A0;
   --u-scolaire-bleu: #3A63D8;
@@ -65,6 +65,7 @@
   --f-note: 'Gochi Hand', cursive;         /* notes au feutre, bulles du chibi */
   --f-darktrip: 'Pirata One', cursive;     /* réservée à Solo (ère Dark Trip) */
   --f-risk: 'IM Fell English SC', serif;   /* réservée à Solo (chapitre Risk) */
+  --f-rfx: 'Archivo', sans-serif;          /* réservée à Real Futbol X : font-stretch 125%, poids 900, capitales */
 
   /* ---- Mise en page ---- */
   --page: 1440px;          /* largeur fixe de toutes les pages */

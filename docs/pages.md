@@ -45,7 +45,7 @@ Book scolaire (07) → Book pro (08, *404*) · Ma DA (00) → accueil
 ## Chaînes YouTube — `youtube.html` — dossier 03
 - **Rôle** : chaînes montées par Romain : miniatures, montage, habillage.
 - **Sections** : `#xd` Roomaaain · `#sl` Sliman · `#inde` vidéos indé. Lecteur YouTube intégré (sur iPhone, ouvre l'app).
-- **Palette** : rouge `#D7263D`, fond `#0E0E10`, crème.
+- **Palette** : rouge `#D7263D`, fond encre `#121214`, crème.
 - **Liens** : bouton « OUVRIR LE DOSSIER PANICORE IRL → » vers `/404.html`.
 - **Lié depuis** : accueil, FC Suspect (suivant). **Suivant** : Real Futbol X.
 - **État** : en ligne. Soucis : DA-13, DA-14, DA-15, DA-17, DA-23, DA-35.
@@ -53,9 +53,9 @@ Book scolaire (07) → Book pro (08, *404*) · Ma DA (00) → accueil
 ## Real Futbol X — `real-futbol-x.html` — dossier 04
 - **Rôle** : jeu Roblox (serveur 100k+) où Romain était producteur : modèles 3D, GUI, kits.
 - **Sections** : `#rig` · `#vest` (vestiaire) · `#kits` (maillots) · `#stade`.
-- **Palette** : bleus `#0B1A3A`, `#2B5BFF`, `#08090D`, blanc. Utilise **Archivo** (écart).
+- **Palette** : bleus `#0B1A3A`, `#2B5BFF`, `#08090D`, blanc. Police d'univers **Archivo** (validée).
 - **Lié depuis** : accueil, YouTube (suivant). **Suivant** : Chibi.
-- **État** : en ligne. Soucis : DA-01, DA-12, DA-32, DA-33.
+- **État** : en ligne. Soucis : voir `problemes.md`.
 
 ## Mon univers chibi — `chibi.html` — dossier 05
 - **Rôle** : la bande de chibis dessinée par Romain.
@@ -71,7 +71,7 @@ Book scolaire (07) → Book pro (08, *404*) · Ma DA (00) → accueil
 ## Book scolaire — `book-scolaire.html` — dossier 07
 - **Rôle** : projets scolaires (Bac Pro CVPM) de 2024 à 2026.
 - **Sections** : `#ctx` (le lycée) · projets par année `#y2024`, `#y2025`, `#y2026`. Visionneuse d'images (lightbox).
-- **Palette** : papier `#F3EEE2`, blanc, encre, bleu stylo `#2445A8`.
+- **Palette** : crème `#F2EEE6`, blanc, encre, bleu stylo `#3A63D8`.
 - **Lié depuis** : accueil. **Suivant** : Book pro → `/404.html`.
 - **État** : en ligne. Soucis : DA-10, DA-11, DA-19, DA-25, DA-31, DA-34, DA-36.
 
