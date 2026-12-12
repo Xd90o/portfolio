@@ -29,12 +29,12 @@
 |---|---|---|---|---|---|
 | DA-10 | book-scolaire (17×), da (3×) | `#F3EEE2` « papier scolaire » | `#F2EEE6` crème — ou garder comme couleur d'univers nommée ? | 🟠 | 💬 |
 | DA-11 | book-scolaire | `#ECE6D8` | `#EDE6D6` / `#F2EEE6` | 🟠 | ⬜ |
-| DA-12 | real-futbol-x (16×) | `#5B86FF` | `#5B8CFF` bleu | 🔴 | ⬜ |
+| DA-12 | real-futbol-x (16×) | `#5B86FF` | `#5B8CFF` bleu | 🔴 | ✅ 2026-12-12 |
 | DA-13 | youtube (18×) | `#0E0E10` fond de page | `#121214` encre ? (ou noir d'univers assumé) | 🟠 | 💬 |
-| DA-14 | youtube (10×) | `#1B1B1F` | `#1C1C20` | 🟠 | ⬜ |
+| DA-14 | youtube (10×) | `#1B1B1F` | `#1C1C20` | 🟠 | ✅ 2026-12-12 |
 | DA-15 | youtube (4×), chibi | `#141210`, `#121212`, `#101014`, `#16161A`, `#14140C` | `#121214` encre | 🟠 | ⬜ |
-| DA-16 | chibi | `#FF8FC8` | `#FF8FCB` rose chibi | 🔴 | ⬜ |
-| DA-17 | youtube, chibi | `#7FA6FF` | `#7BA3FF` (bleu clair de l'accueil) | 🟠 | ⬜ |
+| DA-16 | chibi | `#FF8FC8` | `#FF8FCB` rose chibi | 🔴 | ✅ 2026-12-12 |
+| DA-17 | youtube, chibi | `#7FA6FF` | `#7BA3FF` (bleu clair de l'accueil) | 🟠 | ✅ 2026-12-12 |
 | DA-18 | chibi | `#D8CFC9`, `#E2DCD0`, `#E8D9C4`, `#EADFD3`, `#F3F7F7` | `#D8D3C9` / `#F2EEE6` | 🟠 | ⬜ |
 | DA-19 | book-scolaire, youtube | gris `#55555C` | `#5E5A53` (gris sur clair) | 🟠 | ⬜ |
 | DA-20 | da, book-scolaire | `#D9D2C2`, `#C9C3B8`, `#8A8478`, `#3A3632` | neutres de l'accueil | 🟠 | ⬜ |
@@ -52,8 +52,8 @@
 
 | ID | Page | Souci | Gravité | État |
 |---|---|---|---|---|
-| DA-30 | youtube, real-futbol-x, chibi, book-scolaire, da, 404 | **Curseur** : point de clic à `2 2` au lieu de `3 3` (accueil et Solo). | 🟠 | ⬜ |
-| DA-31 | book-scolaire, da | Survol des boutons `.btnz`/`.chap` **sans** le `filter: brightness(1.1)` (et sans transition du filtre sur da). | 🟠 | ⬜ |
+| DA-30 | youtube, real-futbol-x, chibi, book-scolaire, da, 404 | **Curseur** : point de clic à `2 2` au lieu de `3 3` (accueil et Solo). | 🟠 | ✅ 2026-12-12 |
+| DA-31 | book-scolaire, da | Survol des boutons `.btnz`/`.chap` **sans** le `filter: brightness(1.1)` (et sans transition du filtre sur da). | 🟠 | ✅ 2026-12-12 |
 | DA-32 | real-futbol-x | Étiquette de **téléportation** en Archivo 96px fond bleu au lieu d'Anton 120px. | 🔴 | ⬜ |
 | DA-33 | real-futbol-x | En-tête fixe avec une ombre bleue `0 4px 0 #2B5BFF` au lieu de `0 6px 0 rgba(0,0,0,.25)`. | 🟡 | 💬 |
 | DA-34 | book-scolaire | Bulle du chibi avec **bordure 3px** et fond blanc (ailleurs : pas de bordure). | 🟠 | ⬜ |
@@ -68,7 +68,7 @@
 
 | ID | Page | Souci | Gravité | État |
 |---|---|---|---|---|
-| DA-50 | index | Carte Chibi : « 13 ÉMOTIONS » alors qu'il y en a **12** (confirmé par Romain). | 🔴 | ⬜ |
+| DA-50 | index | Carte Chibi : « 13 ÉMOTIONS » alors qu'il y en a **12** (confirmé par Romain). | 🔴 | ✅ 2026-12-12 |
 | DA-51 | fc-suspect | « Real Futboll X » / « REAL FUTBOLL X » (10×) alors que partout ailleurs c'est « Real Futbol X ». Faute ou vrai nom de l'édition 2026 ? | 🟡 | 💬 |
 | DA-52 | 404 | En-tête « DOSSIER ?? / 08 » : à garder (blague) — à confirmer. | ⚪ | 💬 |
 
@@ -138,3 +138,10 @@
 | Date | ID | Ce qui a été fait |
 |---|---|---|
 | 2026-12-12 | — | Création de la liste (audit complet du site). |
+| 2026-12-12 | DA-50 | Accueil : carte Chibi « 13 ÉMOTIONS » → « 12 ÉMOTIONS ». |
+| 2026-12-12 | DA-30 | Curseur : point de clic `3 3` sur youtube, real-futbol-x, chibi, book-scolaire, da, 404 (même dessin qu'avant). |
+| 2026-12-12 | DA-31 | Boutons : `brightness(1.1)` au survol ajouté sur book-scolaire et da (+ transition du filtre sur da). |
+| 2026-12-12 | DA-12 | Real Futbol X : `#5B86FF` → `#5B8CFF` (15×). |
+| 2026-12-12 | DA-14 | YouTube : `#1B1B1F` → `#1C1C20` (4×). |
+| 2026-12-12 | DA-16 | Chibi : `#FF8FC8` → `#FF8FCB`. |
+| 2026-12-12 | DA-17 | YouTube et Chibi : `#7FA6FF` → `#7BA3FF`. |

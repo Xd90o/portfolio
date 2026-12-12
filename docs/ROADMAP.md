@@ -43,6 +43,10 @@
 
 ## En cours
 
+### Grande correction de la DA (idée validée n°1) — commencée le 2026-12-12
+- **Lot 1 fait** (sans décision nécessaire) : DA-12, DA-14, DA-16, DA-17, DA-30, DA-31, DA-50.
+- **Prochain lot** : les quasi-doublons restants (DA-11, DA-15, DA-18 à DA-23), la bulle du Book scolaire (DA-34), puis les lignes 💬 une fois que Romain a tranché.
+
 ### Panicore IRL — dossier 06 (en construction)
 - Dernier projet de Romain, « le plus travaillé » d'après le chibi. Sortie annoncée « JANV. / FÉV. » sur l'accueil.
 - Aujourd'hui : carte sur l'accueil (fond `#2A2019`, texte `#E0C2A0`, panneau « EN CONSTRUCTION ») → `/404.html`. Aussi lié depuis YouTube (« OUVRIR LE DOSSIER PANICORE IRL → ») et le « Dossier suivant » de Chibi.
