@@ -56,7 +56,7 @@ Petit moteur maison (157 lignes) qui remplit les « trous » du HTML.
 ## 7. Mise en ligne
 - **GitHub Pages** sert la branche `main` du dépôt `xd90o/portfolio` telle quelle (`.nojekyll` présent, `CNAME` = `roomaaaain.fr`). Pas de build.
 - **Tout le dépôt est en ligne**, y compris `CLAUDE.md`, `docs/` et `.claude/` (choix A de Romain) → **ne jamais rien écrire de privé dans ces fichiers**. Option B (publier seulement le site) : ROADMAP idée 4.
-- C'est Claude qui fait les changements et les commits ; **le push ne se fait qu'avec l'accord explicite de Romain** (commande `/publier`).
+- C'est Claude qui fait les changements et les commits ; **le push ne se fait qu'avec l'accord explicite de Romain** (commande `/publier`). Exception : les idées validées par `/idee` (fichier `docs/ROADMAP.md` seul) sont poussées directement sur `main`.
 - Messages de commit en français, style de l'historique : `Page : ce qui a changé` (ex. « Solo : visualizer et affiche Out now de 3 Cans a Day »).
 - Après un push sur `main`, GitHub Pages met en général 1–2 minutes à se mettre à jour.
 

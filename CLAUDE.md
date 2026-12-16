@@ -16,7 +16,7 @@ Référence absolue : l'**accueil** (`index.html`) et **Solo** (`solo.html`), pu
 6. Toute nouvelle page → `docs/pages.md`. Toute nouvelle image → `docs/assets.md` (description précise : Romain ne voit pas les images d'ici). Tout souci trouvé → `docs/problemes.md`.
 7. **À la fin de chaque tâche**, sans qu'on me le demande : mettre à jour les docs concernées et `docs/ROADMAP.md`.
 8. Pas de framework ni de dépendance sans demander.
-9. C'est Claude qui modifie et commit. **Jamais de push sans l'accord explicite de Romain** (`/publier`).
+9. C'est Claude qui modifie et commit. **Jamais de push sans l'accord explicite de Romain** (`/publier`). **Seule exception (voulue par Romain le 2026-12-16)** : une idée validée avec `/idee` est écrite dans `docs/ROADMAP.md`, commitée **seule** (ce fichier uniquement) et poussée directement sur `main`, pour que toutes les sessions la voient. En début de tâche, lire `docs/ROADMAP.md` depuis `main` à jour (`git fetch origin main`).
 10. Pas sûr d'un fait ? **Demander** au lieu d'inventer.
 11. **Tout le dépôt est public en ligne** (docs comprises) : ne jamais écrire d'info privée dans ces fichiers.
 12. Ce fichier reste **court**. Une fois par mois, proposer un ménage des docs (resserrer, retirer l'obsolète). Dernière revue : **2026-12**.
