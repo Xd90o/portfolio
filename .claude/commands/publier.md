@@ -18,6 +18,6 @@ Précision éventuelle : $ARGUMENTS
 5. Si oui :
    - commit ce qui reste, en français, au style de l'historique : `Page : ce qui a changé` ;
    - push.
-   - Le site en ligne vient de la branche **`main`**. Si la session impose une autre branche de travail, pousse sur celle-là et explique à Romain qu'il faudra la fusionner dans `main` pour que ça apparaisse sur roomaaaain.fr.
+   - Le site en ligne vient de la branche **`main`** : le « oui » de Romain vaut accord pour pousser **directement sur `main`**, même si la session impose une autre branche de travail (pousser aussi sur celle-ci si besoin). Pas de pull request, pas de deuxième question (choix de Romain, 2026-12-16).
    - En cas d'erreur réseau, réessaie quelques fois.
 6. Confirme ce qui a été publié. Rappelle que GitHub Pages met 1–2 minutes à se mettre à jour.
