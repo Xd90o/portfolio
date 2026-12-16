@@ -143,7 +143,7 @@ a,a *,button,button *,[role="button"],.btnz,.chap,[data-zoom],[data-zoom] *{curs
 <a class="btnz" href="#kits" data-dc-onclick="{{go.kits}}" style="background: #FF5A1F; color: #1A0800; text-decoration: none; font-family: 'Anton', sans-serif; font-size: 15px; padding: 7px 14px; clip-path: polygon(6% 0, 100% 0, 94% 100%, 0 100%); transform: rotate(-1deg); white-space: nowrap">03 LES MAILLOTS</a>
 <a class="btnz" href="#stade" data-dc-onclick="{{go.stade}}" style="background: #5B8CFF; color: #06102E; text-decoration: none; font-family: 'Anton', sans-serif; font-size: 15px; padding: 7px 14px; clip-path: polygon(6% 0, 100% 0, 94% 100%, 0 100%); transform: rotate(2deg); white-space: nowrap">04 LE STADE</a>
 </nav>
-<div style="display: flex; gap: 14px; align-items: center"><span style="font-size: 12px; letter-spacing: 0.12em; color: #8E9AC8">DOSSIER 04 / 08</span><a class="btnz" href="/" style="background: #F2EEE6; color: #08090D; text-decoration: none; font-family: 'Anton', sans-serif; font-size: 18px; padding: 9px 24px; clip-path: polygon(6% 0, 100% 0, 94% 100%, 0 100%); transform: rotate(-2deg)">← TOUS LES DOSSIERS</a></div>
+<div style="display: flex; gap: 14px; align-items: center"><div style="display: flex; flex-direction: column; align-items: flex-end; gap: 6px"><span style="font-size: 12px; letter-spacing: 0.12em; color: #8E9AC8">DOSSIER 04 / 08</span><div class="rlz" role="group" aria-label="Zoom du site"><span>ZOOM</span><button type="button" class="rlz-b rlz-moins" aria-label="Réduire la page">−</button><button type="button" class="rlz-val" title="Revenir à 100 %">100&nbsp;%</button><button type="button" class="rlz-b rlz-plus" aria-label="Agrandir la page">+</button></div></div><a class="btnz" href="/" style="background: #F2EEE6; color: #08090D; text-decoration: none; font-family: 'Anton', sans-serif; font-size: 18px; padding: 9px 24px; clip-path: polygon(6% 0, 100% 0, 94% 100%, 0 100%); transform: rotate(-2deg)">← TOUS LES DOSSIERS</a></div>
 </header>
 </div>
 <section style="position: relative; height: 900px; background: #2B5BFF; overflow: hidden">
@@ -285,7 +285,7 @@ a,a *,button,button *,[role="button"],.btnz,.chap,[data-zoom],[data-zoom] *{curs
 <div data-dc-ref="{{tpRef}}" class="tp-ov" aria-hidden="true"><div class="tp-band" style="background: #FFFFFF; --d: 0.000s"></div><div class="tp-band" style="background: #2B5BFF; --d: 0.035s"></div><div class="tp-band" style="background: #08090D; --d: 0.070s"></div><div class="tp-band" style="background: #5B8CFF; --d: 0.105s"></div><div class="tp-band" style="background: #FF5A1F; --d: 0.140s"></div><div class="tp-band" style="background: #06102E; --d: 0.175s"></div><div class="tp-band" style="background: #2B5BFF; --d: 0.210s"></div><div data-dc-ref="{{tpLblRef}}" class="tp-lbl"></div></div>
 </div>
 </x-dc>
-<script src="/assets/dc.js?v=8631a274"></script>
+<script src="/assets/dc.js?v=rlz20261216"></script>
 <script>
 window.__DC = class Component extends DCLogic {
   initHeader() {

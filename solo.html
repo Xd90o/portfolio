@@ -88,7 +88,7 @@ input[type="text"],input[type="email"],textarea{cursor:text !important}
 </a>
 <nav aria-label="Chapitres du dossier" style="display: flex; gap: 6px; align-items: center"><a class="btnz" href="#ch1" data-dc-onclick="{{go.ch1}}" style="background: #39FF14; color: #062200; text-decoration: none; font-family: 'Anton', sans-serif; font-size: 15px; padding: 7px 14px; clip-path: polygon(6% 0, 100% 0, 94% 100%, 0 100%); transform: rotate(-2deg); white-space: nowrap">01 GREEN BOY</a><a class="btnz" href="#ch2" data-dc-onclick="{{go.ch2}}" style="background: #EDE6D6; color: #0C0C0C; text-decoration: none; font-family: 'Anton', sans-serif; font-size: 15px; padding: 7px 14px; clip-path: polygon(6% 0, 100% 0, 94% 100%, 0 100%); transform: rotate(1.5deg); white-space: nowrap">02 RISK</a><a class="btnz" href="#ch3" data-dc-onclick="{{go.ch3}}" style="background: #4C5BFF; color: #04061A; text-decoration: none; font-family: 'Anton', sans-serif; font-size: 15px; padding: 7px 14px; clip-path: polygon(6% 0, 100% 0, 94% 100%, 0 100%); transform: rotate(-1deg); white-space: nowrap">03 LE DARK TRIP</a></nav>
 <div style="display: flex; gap: 14px; align-items: center">
-<span style="font-size: 12px; letter-spacing: 0.12em; color: #A9A49B">DOSSIER 01 / 08</span>
+<div style="display: flex; flex-direction: column; align-items: flex-end; gap: 6px"><span style="font-size: 12px; letter-spacing: 0.12em; color: #A9A49B">DOSSIER 01 / 08</span><div class="rlz" role="group" aria-label="Zoom du site"><span>ZOOM</span><button type="button" class="rlz-b rlz-moins" aria-label="Réduire la page">−</button><button type="button" class="rlz-val" title="Revenir à 100 %">100&nbsp;%</button><button type="button" class="rlz-b rlz-plus" aria-label="Agrandir la page">+</button></div></div>
 <a class="btnz" href="/" style="background: #F2EEE6; color: #121214; text-decoration: none; font-family: 'Anton', sans-serif; font-size: 18px; padding: 9px 24px; clip-path: polygon(6% 0, 100% 0, 94% 100%, 0 100%); transform: rotate(-2deg)">← TOUS LES DOSSIERS</a>
 </div>
 </header>
@@ -495,7 +495,7 @@ what have you done?</div>
 <div data-dc-ref="{{tpRef}}" class="tp-ov" aria-hidden="true"><div class="tp-band" style="background: #F2EEE6; --d: 0.000s"></div><div class="tp-band" style="background: #050505; --d: 0.035s"></div><div class="tp-band" style="background: #39FF14; --d: 0.070s"></div><div class="tp-band" style="background: #0C0C0C; --d: 0.105s"></div><div class="tp-band" style="background: #EDE6D6; --d: 0.140s"></div><div class="tp-band" style="background: #4C5BFF; --d: 0.175s"></div><div class="tp-band" style="background: #050505; --d: 0.210s"></div><div data-dc-ref="{{tpLblRef}}" class="tp-lbl"></div></div>
 </div>
 </x-dc>
-<script src="/assets/dc.js?v=8631a274"></script>
+<script src="/assets/dc.js?v=rlz20261216"></script>
 <script>
 window.__DC = class Component extends DCLogic {
   initHeader() {

@@ -113,7 +113,7 @@
 | TEC-01 | fc-suspect | Vidéos lourdes : `cv2.mp4` 17 Mo (4 min 19), `cv0` 9,7 Mo, `cv1` 8,7 Mo, `cv5` 7 Mo, `v_fragon_full` 6,5 Mo. | 🟠 | ⬜ |
 | TEC-02 | fc-suspect | Au premier affichage, le script **précharge toutes les images** des carrousels (`vc*`) d'un coup. | 🟠 | ⬜ |
 | TEC-03 | toutes | Sans JavaScript (ou si `dc.js` plante), les `{{…}}` s'afficheraient tels quels et les images du chibi seraient vides. | 🟡 | ⬜ |
-| TEC-04 | toutes | Version de `dc.js` (`?v=8631a274`) à changer **à la main sur 9 pages** à chaque modif de `dc.js`. | 🟡 | ⬜ |
+| TEC-04 | toutes | Version de `dc.js` (`?v=…`, aujourd’hui `rlz20261216`) à changer **à la main sur 9 pages** à chaque modif de `dc.js`. | 🟡 | ⬜ |
 | TEC-05 | toutes | Code JS dupliqué dans chaque page (`initHeader`, `teleport`, `initZoom`, `componentWillUnmount`). | 🟡 | ⬜ |
 | TEC-06 | index | Ajouter un dossier demande de modifier ~6 endroits de l'accueil + « DOSSIER 0X / 08 » sur toutes les pages (voir `technique.md` §8). | 🟡 | ⬜ |
 | TEC-07 | index | Clé Web3Forms visible dans le code (normal pour ce service) : vérifier dans le compte Web3Forms que les envois sont **limités au domaine roomaaaain.fr**. | 🟡 | 💬 |

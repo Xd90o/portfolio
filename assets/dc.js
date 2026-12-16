@@ -129,6 +129,7 @@
     var root = document.querySelector('x-dc');
     if (!root || !window.__DC) return;
     window.__dcMount = new Mount(root, window.__DC);
+    zoomInit();
     root.removeAttribute('data-dc-boot');
     // perf : on met en pause les vidéos en boucle hors de l'écran
     if ('IntersectionObserver' in window) {
@@ -143,15 +144,75 @@
     }
   }
   window.__dcBoot = boot;
-  // Largeur utilisée pour adapter la page à l'écran. Si le visiteur dézoome (Ctrl -), on garde
-  // la taille réelle de la fenêtre au lieu de ré-agrandir la page : elle rapetisse et se centre.
+  // ---- Zoom du site (contrôle « ZOOM − 100 % + » de l'en-tête) ----
+  // La page est dessinée en 1440px puis adaptée à la fenêtre (initZoom de chaque page).
+  // Le visiteur peut la réduire par paliers ; le choix est gardé pour toutes les pages.
+  var ZK = 'rl_zoom', PALIERS = [1, 0.9, 0.8, 0.7, 0.6];
+  var TOUCH = (window.matchMedia && window.matchMedia('(pointer: coarse)').matches) || /iP(hone|ad|od)|Android/.test(navigator.userAgent || '');
+  function zoomGet() {
+    var f = 1;
+    try { f = parseFloat(localStorage.getItem(ZK)) || 1; } catch (e) {}
+    return PALIERS.indexOf(f) >= 0 ? f : 1;
+  }
+  function zoomSet(f) {
+    try { if (f === 1) localStorage.removeItem(ZK); else localStorage.setItem(ZK, String(f)); } catch (e) {}
+    zoomShow();
+    window.dispatchEvent(new Event('resize')); // chaque page ré-adapte son zoom (initZoom)
+  }
+  function zoomShow() {
+    var f = zoomGet();
+    document.querySelectorAll('.rlz').forEach(function (z) {
+      var v = z.querySelector('.rlz-val'), m = z.querySelector('.rlz-moins'), p = z.querySelector('.rlz-plus');
+      if (v) v.textContent = Math.round(f * 100) + '\u00a0%';
+      if (m) m.disabled = f <= PALIERS[PALIERS.length - 1];
+      if (p) p.disabled = f >= 1;
+    });
+  }
+  function zoomStep(d) {
+    var i = PALIERS.indexOf(zoomGet()) + d;
+    zoomSet(PALIERS[Math.max(0, Math.min(PALIERS.length - 1, i))]);
+  }
+  function zoomInit() {
+    if (TOUCH) document.documentElement.classList.add('rl-touch');
+    if (!document.getElementById('rlz-css')) {
+      // Style du contrôle (les pages ne chargent pas encore da.css) : valeurs de la DA uniquement.
+      var css = document.createElement('style');
+      css.id = 'rlz-css';
+      css.textContent =
+        '.rlz{display:flex;align-items:center;justify-content:flex-end;gap:7px;font-family:\'Space Mono\',monospace;font-size:11px;letter-spacing:.12em;line-height:1;color:#A9A49B;white-space:nowrap}' +
+        '.rl-touch .rlz{display:none !important}' +
+        '.rlz button{appearance:none;-webkit-appearance:none;margin:0;font:inherit;letter-spacing:0;color:inherit;background:none;border:0;padding:0}' +
+        '.rlz .rlz-val{letter-spacing:.12em;min-width:5ch;text-align:center;transition:color .2s}' +
+        '.rlz .rlz-val:hover{color:#F2EEE6}' +
+        '.rlz .rlz-b{position:relative;width:18px;height:18px;box-sizing:border-box;border:1.5px solid #F2EEE6;color:#F2EEE6;font-weight:700;font-size:12px;line-height:15px;text-align:center;' +
+          'clip-path:polygon(0 0,calc(100% - 5px) 0,100% 5px,100% 100%,0 100%);transition:transform .2s cubic-bezier(.3,1.6,.5,1),background .2s,color .2s}' +
+        '.rlz .rlz-b::after{content:"";position:absolute;right:-0.5px;top:1.75px;width:8px;height:1.5px;background:#F2EEE6;transform:rotate(45deg)}' +
+        '.rlz .rlz-moins{transform:rotate(-2deg)}.rlz .rlz-plus{transform:rotate(1.5deg)}' +
+        '.rlz .rlz-b:hover:not(:disabled){transform:rotate(0deg) scale(1.12);background:#F2EEE6;color:#121214}' +
+        '.rlz .rlz-b:active:not(:disabled){transform:scale(.94)}' +
+        '.rlz .rlz-b:disabled{opacity:.3}' +
+        '.rlz.rlz-encre{color:#5E5A53}.rlz.rlz-encre .rlz-val:hover{color:#121214}' +
+        '.rlz.rlz-encre .rlz-b{border-color:#121214;color:#121214}.rlz.rlz-encre .rlz-b::after{background:#121214}' +
+        '.rlz.rlz-encre .rlz-b:hover:not(:disabled){background:#121214;color:#F2EEE6}';
+      document.head.appendChild(css);
+    }
+    document.querySelectorAll('.rlz').forEach(function (z) {
+      if (z.__rlz) return; z.__rlz = 1;
+      z.addEventListener('click', function (e) {
+        var b = e.target.closest && e.target.closest('button');
+        if (!b || b.disabled) return;
+        if (b.classList.contains('rlz-moins')) zoomStep(1);
+        else if (b.classList.contains('rlz-plus')) zoomStep(-1);
+        else if (b.classList.contains('rlz-val')) zoomSet(1);
+      });
+    });
+    zoomShow();
+  }
+  window.__rlZoomInit = zoomInit;
+  // Largeur utilisée pour adapter la page à l'écran : la largeur de la fenêtre × le zoom choisi.
+  // Plus petit que 100 % : la page rapetisse et se centre. Téléphones / tablettes : toujours 100 %.
   window.__rlFitW = function () {
     var iw = window.innerWidth || document.documentElement.clientWidth || 1440;
-    var ow = window.outerWidth || 0, z = 1;
-    // téléphones / tablettes : comportement d'origine (pas de gestion du dézoom)
-    var touch = (window.matchMedia && window.matchMedia('(pointer: coarse)').matches) || /iP(hone|ad|od)|Android/.test(navigator.userAgent || '');
-    if (touch) return iw;
-    if (ow > 200 && ow < iw * 0.985) z = Math.max(0.25, ow / iw);
-    return iw * z;
+    return TOUCH ? iw : iw * zoomGet();
   };
 })();

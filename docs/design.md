@@ -394,6 +394,22 @@ rose qui ondule avec des cœurs, boutons CONTACTER (crème) et FUIR ↑ (orange)
 Space Mono 13px, « ROMAIN » géant `#1F1F24` 360px qui dérive, logo crème 230px (lance le
 mini-jeu Tape-chibi), © en 11px `#8E8A82`.
 
+### 8.16 Contrôle de zoom de l'en-tête (toutes les pages) — validé par Romain le 2026-12-16
+`ZOOM [−] 100 % [+]`, tout à droite de l'en-tête : sous « DISPO POUR DES PROJETS / 2022 — 2026 »
+sur l'accueil (en position absolue, l'en-tête ne grandit pas), sous « DOSSIER 0X / 08 » sur les
+pages projet. Rien de nouveau dans la DA :
+- texte Space Mono 11px, ls .12em, `--gris-kicker` (`--gris-clair` sur fond crème) ; le pourcentage
+  est cliquable (retour à 100 %) et passe en crème (encre sur fond crème) au survol ;
+- boutons − et + : cases 18×18, bord `1.5px` crème comme les tags de Solo (§8.10), un coin coupé
+  de 5px (avec son trait en biais), penchées `-2°` / `+1.5°` ; au survol elles se redressent,
+  grossissent (`scale(1.12)`, ressort .2s, comme `.btnz`) et se remplissent de crème, texte encre ;
+  bouton inutilisable (déjà à 100 % ou 60 %) : opacité .3 ;
+- sur fond crème (Book scolaire, Ma DA) : classe `rlz-encre`, tout passe en encre comme le logo.
+Le code (HTML à copier, style dans `dc.js`) est décrit dans `technique.md` §2. Caché sur téléphone/tablette.
+```html
+<div class="rlz" role="group" aria-label="Zoom du site"><span>ZOOM</span><button type="button" class="rlz-b rlz-moins" aria-label="Réduire la page">−</button><button type="button" class="rlz-val" title="Revenir à 100 %">100&nbsp;%</button><button type="button" class="rlz-b rlz-plus" aria-label="Agrandir la page">+</button></div>
+```
+
 ---
 
 ## 9. La mascotte chibi
@@ -502,3 +518,4 @@ Avant de toucher au visuel : regarder les captures de [`docs/references/`](refer
 
 *Dernière mise à jour : 2026-12-12 — création du document (extraction de index.html, solo.html, da.html).*
 *2026-12-12 — décisions de Romain : Archivo = police d'univers RFX, ombre bleue de l'en-tête RFX, lueur de lampe Chibi, deux rouges de l'accueil gardés ; papier scolaire = crème ; fond YouTube = encre ; bleu Book scolaire = `#3A63D8`.*
+*2026-12-16 — contrôle de zoom de l'en-tête (§8.16), validé par Romain.*

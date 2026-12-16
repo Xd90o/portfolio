@@ -14,11 +14,12 @@
 Petit moteur maison (157 lignes) qui remplit les « trous » du HTML.
 - Dans le HTML : du texte `{{nom}}` et des attributs `data-dc-onclick`, `data-dc-ref`, `data-dc-src`, `data-dc-class`, `data-dc-style`.
 - Dans la page : `window.__DC = class extends DCLogic { … renderVals() { return { nom: … } } }`. `renderVals()` renvoie les valeurs ; `this.setState({...})` redessine (au prochain micro-tick).
-- Fin du `<body>` : `<script src="/assets/dc.js?v=8631a274"></script>` puis `<script>window.__dcBoot();</script>`.
+- Fin du `<body>` : `<script src="/assets/dc.js?v=rlz20261216"></script>` puis `<script>window.__dcBoot();</script>`.
 - Bonus de `dc.js` :
   - les vidéos `autoplay loop` hors de l'écran sont mises en pause (IntersectionObserver, marge 200px) ;
-  - `window.__rlFitW()` donne la largeur à utiliser pour le zoom (gère le dézoom Ctrl − sur ordi ; sur téléphone/tablette, comportement d'origine).
-- **Version `?v=8631a274`** : à changer **à la main dans les 9 pages** si on modifie `dc.js` (sinon les navigateurs gardent l'ancienne version en cache).
+  - `window.__rlFitW()` donne la largeur à utiliser pour le zoom : largeur de la fenêtre × zoom choisi par le visiteur (sur téléphone/tablette : toujours 100 %, comportement d'origine). Le Ctrl − du navigateur n'est plus détecté (retiré le 2026-12-16).
+  - **Contrôle de zoom** « ZOOM − 100 % + » (classe `.rlz`, voir `design.md` §8.16) : `dc.js` branche les boutons au démarrage, ajoute leur style (balise `<style id="rlz-css">`, car les pages ne chargent pas encore `da.css`) et cache le contrôle sur écran tactile (classe `rl-touch` sur `<html>`). Paliers `1 / .9 / .8 / .7 / .6`, gardés dans `localStorage['rl_zoom']` (absent = 100 %). Un changement envoie un événement `resize` : l'`initZoom()` de chaque page se recalcule.
+- **Version `?v=rlz20261216`** : à changer **à la main dans les 9 pages** si on modifie `dc.js` (sinon les navigateurs gardent l'ancienne version en cache).
 
 ## 3. Compteur de dossiers ouverts (`rl_seen`)
 - Chaque page projet a, dans son `<head>`, une ligne qui ajoute son numéro dans `localStorage['rl_seen']` (tableau JSON). Exemple Solo :
@@ -81,6 +82,7 @@ Petit moteur maison (157 lignes) qui remplit les « trous » du HTML.
 - **FC Suspect** : vidéos très lourdes (cv2 = 17 Mo) et préchargement de toutes les images des carrousels.
 - **Polices** : le lien Google Fonts diffère selon les pages ; une police utilisée doit être dans le lien de **cette** page.
 - **Cache** : changer `?v=` de `dc.js` après modif (§2).
+- **Nom de classe `.zm`** : déjà pris par les images agrandissables de Book scolaire et RFX (avec un `::after` « ⤢ AGRANDIR » qui couvre tout). Le contrôle de zoom s'appelle donc `.rlz`. Vérifier qu'un nouveau nom de classe n'existe pas déjà dans les pages.
 - **Caractères** : les textes utilisent l'apostrophe typographique `’` et les espaces fines ; garder le même style.
 
 ## 10. Outils de vérification (dans l'environnement de Claude)

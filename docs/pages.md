@@ -11,13 +11,15 @@ Book scolaire (07) → Book pro (08, *404*) · Ma DA (00) → accueil
 **Compteur « DOSSIERS OUVERTS — n/8 »** (localStorage `rl_seen`, voir `technique.md` §3) :
 1 Solo · 2 FC Suspect · 3 YouTube · 4 RFX · 5 Chibi · 6 Panicore *(pas encore)* · 7 Book scolaire · 8 Book pro *(pas encore)*. Ma DA = dossier 00, non compté.
 
+**Contrôle de zoom** « ZOOM − 100 % + » : dans l’en-tête des **9 pages** (sous « DOSSIER 0X / 08 » sur les pages projet), choix gardé pour tout le site (`technique.md` §2, `design.md` §8.16).
+
 ---
 
 ## Accueil — `index.html` ⭐ page de référence
 - **Rôle** : le book. Présente Romain et ouvre tous les dossiers.
 - **Titre** : « Romain — Book / Portfolio »
 - **Sections** :
-  - en-tête (logo, ROMAIN, nav 01 PROJETS / 02 C'EST MOI / 03 CONTACT, « DISPO POUR DES PROJETS »)
+  - en-tête (logo, ROMAIN, nav 01 PROJETS / 02 C'EST MOI / 03 CONTACT, « DISPO POUR DES PROJETS », contrôle « ZOOM − 100 % + » dessous)
   - héros : ROMAIN géant, « MONTEUR · DESIGNER · 3D », compteur de dossiers ouverts, chibi qui parle
   - bande défilante
   - `#dossiers` : les cartes de tous les dossiers (DA, Solo, FC Suspect, YouTube, RFX, Chibi, Panicore, Book scolaire, Book pro)
