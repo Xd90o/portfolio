@@ -39,6 +39,28 @@
 - Alléger les grosses vidéos de FC Suspect et le préchargement des carrousels (TEC-01, TEC-02).
 - Respecter « réduire les animations » du téléphone/ordi (TEC-08).
 
+### 6. Petit contrôle de zoom « − 100 % + » dans l'en-tête
+- **Pourquoi** : le dézoom du navigateur (Ctrl −) ne marche pas chez Romain (Brave/Windows). Le code actuel (`__rlFitW` dans `assets/dc.js`) devine le dézoom en comparant `outerWidth` et `innerWidth` : astuce fragile. Le site paraît « gros » et Romain veut pouvoir le réduire.
+- **Validé par Romain le 2026-12-16** (« oui c'est bien », après la description de l'emplacement et du style).
+- **Fonctionnalités** :
+  - Petit contrôle tout à droite de l'en-tête, sous « DISPO POUR DES PROJETS / 2022 — 2026 » (sur les pages projet : à côté de « DOSSIER 0X / 08 », sans changer la hauteur de l'en-tête) : `ZOOM [−] 100 % [+]`.
+  - Paliers : 100 / 90 / 80 / 70 / 60 %. 100 % = la taille actuelle adaptée à la fenêtre. Pas de plus de 100 % (la page est dessinée en 1440 px, elle dépasserait de la fenêtre).
+  - Clic sur « 100 % » = retour à la taille normale.
+  - Le choix est gardé dans `localStorage` et s'applique à toutes les pages.
+  - Caché sur téléphone/tablette (le pincement existe déjà).
+  - Rendu avec le dézoom : page plus petite, centrée, noir sur les côtés (comme la capture de Romain).
+- **Style (rien de nouveau dans la DA)** : Space Mono 11px, gris `#A9A49B` (`--gris-kicker`) ; boutons − et + = petites cases bord crème 1,5px à coin coupé comme les tags de Solo, penchées (−2° / +1,5°) ; au survol elles se redressent, deviennent crème et grossissent (comportement des `.btnz`) ; sur fond crème (Book scolaire) elles passent en encre comme le logo. Aucune icône, aucune couleur ni police nouvelle. À noter dans `design.md` après réalisation.
+- **Choix techniques** :
+  - Un seul endroit : `dc.js` (+ `da.css` pour le style) ; `initZoom()` de chaque page multiplie le zoom d'adaptation actuel par le facteur choisi. Changer `?v=` de `dc.js` sur les 9 pages (`technique.md` §2).
+  - Le bouton est ajouté dans l'en-tête des 9 pages.
+  - Tester en 1280, 1440 et 1920 px de large (sur ordi, pas sur vrai téléphone : le contrôle y est caché). Vérifier que l'en-tête fixe (qui se cache/revient) suit bien le zoom.
+- **Décidé par défaut (Romain n'a pas répondu, à lui de corriger si besoin)** :
+  - Retirer la détection de Ctrl − (`__rlFitW`) pour que les deux systèmes ne se mélangent pas (recommandé par Claude).
+  - Mot « ZOOM » (et non « TAILLE »).
+  - Paliers jusqu'à 60 % seulement.
+- **Questions ouvertes** : emplacement exact sur les pages projet (à voir en regardant l'en-tête de chaque page) ; faut-il garder Ctrl − en plus ? ; retour de Romain sur le rendu une fois fait.
+- **Lien avec le reste** : ne remplace pas la version mobile (idée 3) ni l'adaptation de la page en largeur libre (gros chantier lié à MOB-03). Le « bug » vu sur la capture (logo cassé, `{{chibi.msg}}` visibles pendant le chargement) est à part : TEC-03.
+
 ---
 
 ## En cours
