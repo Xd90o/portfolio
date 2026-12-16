@@ -209,6 +209,26 @@
     zoomShow();
   }
   window.__rlZoomInit = zoomInit;
+  // Ctrl + molette et Ctrl − / + / 0 : font la même chose que les boutons du contrôle
+  // (au lieu du zoom du navigateur, qui ne marche pas avec une page dessinée en 1440px).
+  if (!TOUCH) {
+    var lastWheel = 0;
+    window.addEventListener('wheel', function (e) {
+      if (!e.ctrlKey && !e.metaKey) return;
+      e.preventDefault();
+      var now = Date.now();
+      if (now - lastWheel < 200 || !e.deltaY) return; // pavé tactile : un cran toutes les 0,2 s
+      lastWheel = now;
+      zoomStep(e.deltaY > 0 ? 1 : -1);
+    }, { passive: false });
+    window.addEventListener('keydown', function (e) {
+      if (!(e.ctrlKey || e.metaKey) || e.altKey) return;
+      var k = e.key, c = e.code;
+      if (k === '-' || k === '_' || c === 'Minus' || c === 'NumpadSubtract') { e.preventDefault(); zoomStep(1); }
+      else if (k === '+' || k === '=' || c === 'Equal' || c === 'NumpadAdd') { e.preventDefault(); zoomStep(-1); }
+      else if (k === '0' || c === 'Digit0' || c === 'Numpad0') { e.preventDefault(); zoomSet(1); }
+    });
+  }
   // Largeur utilisée pour adapter la page à l'écran : la largeur de la fenêtre × le zoom choisi.
   // Plus petit que 100 % : la page rapetisse et se centre. Téléphones / tablettes : toujours 100 %.
   window.__rlFitW = function () {

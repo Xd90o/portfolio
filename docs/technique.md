@@ -14,12 +14,13 @@
 Petit moteur maison (157 lignes) qui remplit les « trous » du HTML.
 - Dans le HTML : du texte `{{nom}}` et des attributs `data-dc-onclick`, `data-dc-ref`, `data-dc-src`, `data-dc-class`, `data-dc-style`.
 - Dans la page : `window.__DC = class extends DCLogic { … renderVals() { return { nom: … } } }`. `renderVals()` renvoie les valeurs ; `this.setState({...})` redessine (au prochain micro-tick).
-- Fin du `<body>` : `<script src="/assets/dc.js?v=rlz20261216"></script>` puis `<script>window.__dcBoot();</script>`.
+- Fin du `<body>` : `<script src="/assets/dc.js?v=rlz20261216b"></script>` puis `<script>window.__dcBoot();</script>`.
 - Bonus de `dc.js` :
   - les vidéos `autoplay loop` hors de l'écran sont mises en pause (IntersectionObserver, marge 200px) ;
-  - `window.__rlFitW()` donne la largeur à utiliser pour le zoom : largeur de la fenêtre × zoom choisi par le visiteur (sur téléphone/tablette : toujours 100 %, comportement d'origine). Le Ctrl − du navigateur n'est plus détecté (retiré le 2026-12-16).
+  - `window.__rlFitW()` donne la largeur à utiliser pour le zoom : largeur de la fenêtre × zoom choisi par le visiteur (sur téléphone/tablette : toujours 100 %, comportement d'origine). L'ancienne détection du dézoom du navigateur est retirée (2026-12-16) : Ctrl − / molette passent maintenant par notre zoom (voir plus bas).
   - **Contrôle de zoom** « ZOOM − 100 % + » (classe `.rlz`, voir `design.md` §8.16) : `dc.js` branche les boutons au démarrage, ajoute leur style (balise `<style id="rlz-css">`, car les pages ne chargent pas encore `da.css`) et cache le contrôle sur écran tactile (classe `rl-touch` sur `<html>`). Paliers `1 / .9 / .8 / .7 / .6`, gardés dans `localStorage['rl_zoom']` (absent = 100 %). Un changement envoie un événement `resize` : l'`initZoom()` de chaque page se recalcule.
-- **Version `?v=rlz20261216`** : à changer **à la main dans les 9 pages** si on modifie `dc.js` (sinon les navigateurs gardent l'ancienne version en cache).
+  - **Ctrl + molette** et **Ctrl − / Ctrl + / Ctrl 0** (aussi Cmd sur Mac) sont interceptés par `dc.js` : le zoom du navigateur est bloqué et notre zoom bouge d'un cran à la place (Ctrl 0 = 100 %). Molette : un cran toutes les 0,2 s au plus (sinon le pincement du pavé tactile irait de 100 à 60 % d'un coup). Pas au-dessus de 100 %. Le menu Zoom du navigateur, lui, ne peut pas être intercepté. Rien sur téléphone/tablette.
+- **Version `?v=rlz20261216b`** : à changer **à la main dans les 9 pages** si on modifie `dc.js` (sinon les navigateurs gardent l'ancienne version en cache).
 
 ## 3. Compteur de dossiers ouverts (`rl_seen`)
 - Chaque page projet a, dans son `<head>`, une ligne qui ajoute son numéro dans `localStorage['rl_seen']` (tableau JSON). Exemple Solo :
